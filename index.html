@@ -705,7 +705,7 @@ body {
       <div style="background:var(--bg-card);border:1px solid var(--border-soft);border-radius:18px;padding:26px;backdrop-filter:blur(20px);">
         <div style="font-size:28px;margin-bottom:14px;">🧠</div>
         <div style="font-family:var(--font-serif);font-size:17px;font-weight:700;margin-bottom:10px;line-height:1.25;">What it is</div>
-        <p style="color:var(--text-secondary);font-size:13.5px;line-height:1.65;">EFT (Emotional Freedom Technique), known as Tapping, is a gentle, evidence-based practice that combines focused thought with tapping on specific acupressure points on the face and body. It works by calming the nervous system and helping the brain release stored emotional pain.</p>
+        <p style="color:var(--text-secondary);font-size:13.5px;line-height:1.65;">EFT (Emotional Freedom Techniques), known as Tapping, is a gentle, evidence-based practice that combines focused thought with tapping on specific acupressure points on the face and body. It works by calming the nervous system and helping the brain release stored emotional pain.</p>
       </div>
 
       <div style="background:var(--bg-card);border:1px solid var(--border-soft);border-radius:18px;padding:26px;backdrop-filter:blur(20px);">
@@ -727,10 +727,10 @@ body {
       <div style="text-align:center;margin-bottom:28px;">
         <div style="font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--orange);margin-bottom:10px;font-weight:600;">✦ Reference Guide ✦</div>
         <h3 style="font-family:var(--font-serif);font-size:26px;font-weight:700;margin-bottom:8px;">The 9 Tapping Points</h3>
-        <p style="color:var(--text-secondary);font-size:14px;max-width:520px;margin:0 auto;">Tap each point 5 to 7 times in the order shown. You can tap on either side of the body — both work equally well.</p>
+        <p style="color:var(--text-secondary);font-size:14px;max-width:520px;margin:0 auto;">Tap each point 5 to 7 times in the order shown. You can tap on either side of the body, both work equally well.</p>
       </div>
 
-      <!-- Diagram: two columns — SVG figure left, reference list right -->
+      <!-- Diagram: two columns, SVG figure left, reference list right -->
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;">
 
         <!-- SVG Tapping Figure -->
@@ -838,7 +838,7 @@ body {
             <circle cx="124" cy="468" r="5" fill="#f28b2d"/>
             <text x="124" y="471" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="white" text-anchor="middle">8</text>
 
-            <!-- 9. Karate Chop -->
+            <!-- 9. Side of Your Hand -->
             <circle cx="362" cy="502" r="10" fill="white" stroke="#f28b2d" stroke-width="3" filter="url(#ds)"/>
             <circle cx="362" cy="502" r="5" fill="#f28b2d"/>
             <text x="362" y="505" font-family="Arial,sans-serif" font-size="7" font-weight="700" fill="white" text-anchor="middle">9</text>
@@ -863,7 +863,7 @@ body {
             <text x="360" y="272" font-family="Arial,sans-serif" font-size="10" font-weight="600" fill="rgba(248,245,255,0.85)">Chin</text>
             <text x="128" y="364" font-family="Arial,sans-serif" font-size="10" font-weight="600" fill="rgba(248,245,255,0.85)" text-anchor="end">Collarbone</text>
             <text x="70" y="472" font-family="Arial,sans-serif" font-size="10" font-weight="600" fill="rgba(248,245,255,0.85)" text-anchor="end">Under Arm</text>
-            <text x="424" y="506" font-family="Arial,sans-serif" font-size="10" font-weight="600" fill="rgba(248,245,255,0.85)">Karate Chop</text>
+            <text x="424" y="506" font-family="Arial,sans-serif" font-size="10" font-weight="600" fill="rgba(248,245,255,0.85)">Side of Your Hand</text>
           </svg>
         </div>
 
@@ -874,8 +874,8 @@ body {
           <!-- START HERE badge -->
           <div style="background:linear-gradient(135deg,rgba(242,139,45,0.2),rgba(255,209,65,0.15));border:1px solid rgba(242,139,45,0.5);border-radius:12px;padding:14px 16px;">
             <div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--orange);font-weight:700;margin-bottom:4px;">★ START HERE</div>
-            <div style="font-family:var(--font-serif);font-size:15px;font-weight:700;margin-bottom:2px;">Karate Chop</div>
-            <div style="font-size:12px;color:var(--text-muted);">Side of the hand · Set-up statement × 3</div>
+            <div style="font-family:var(--font-serif);font-size:15px;font-weight:700;margin-bottom:2px;">Side of Your Hand</div>
+            <div style="font-size:12px;color:var(--text-muted);">Set-up statement × 3</div>
           </div>
 
           <!-- Points 1-8 -->
@@ -999,7 +999,7 @@ body {
 <script>
 // ==================== DATA ====================
 const TAPPING_POINTS = [
-  "Karate Chop", "Top of Head", "Eyebrow", "Side of Eye",
+  "Side of Your Hand", "Top of Head", "Eyebrow", "Side of Eye",
   "Under the Eye", "Under the Nose", "Chin", "Collarbone", "Under the Arm"
 ];
 
@@ -1930,7 +1930,7 @@ function openSession(id) {
   const points = TAPPING_POINTS;
   document.getElementById("playerContent").innerHTML = `
     <div class="script-section">
-      <div class="script-section-label">Set-Up Statement (tap karate chop point)</div>
+      <div class="script-section-label">Set-Up Statement (tap side of your hand)</div>
       <div class="setup-box">"${s.setup}"</div>
     </div>
     <div class="script-section">
